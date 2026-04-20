@@ -1,0 +1,209 @@
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap');
+
+        html {
+            font-size: 14px;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        #home h1 {
+            font-size: 3.5rem !important;
+            line-height: 1.2;
+        }
+
+        #home p {
+            font-size: 1.125rem !important;
+        }
+
+        h2.text-5xl, h2.text-7xl {
+            font-size: 3rem !important;
+        }
+
+        h3.text-3xl { font-size: 1.5rem !important; }
+        h3.text-2xl { font-size: 1.25rem !important; }
+        h3.text-xl  { font-size: 1.125rem !important; }
+
+        button, .button, a.button {
+            font-size: 0.875rem !important;
+            padding: 0.75rem 1.5rem !important;
+        }
+
+        .glass-strong p, .glass p { font-size: 0.875rem !important; }
+
+        .w-16.h-16 { width: 3.5rem !important; height: 3.5rem !important; }
+        .w-20.h-20 { width: 4rem !important;   height: 4rem !important; }
+
+        nav { font-size: 0.875rem; }
+        nav .text-2xl  { font-size: 1.25rem !important; }
+        nav .w-12.h-12 { width: 2.5rem !important; height: 2.5rem !important; }
+
+        .text-5xl.font-bold.gradient-text { font-size: 2.5rem !important; }
+
+        @media (max-width: 768px) {
+            html { font-size: 13px; }
+            #home h1 { font-size: 2.5rem !important; }
+            h2.text-5xl, h2.text-7xl { font-size: 2rem !important; }
+        }
+
+        @media (min-width: 769px)  and (max-width: 1024px) { html { font-size: 13.5px; } }
+        @media (min-width: 1025px) and (max-width: 1440px) { html { font-size: 14px;   } }
+        @media (min-width: 1441px) { html { font-size: 15px; } }
+
+        .py-32 { padding-top: 6rem !important; padding-bottom: 6rem !important; }
+        .mb-20 { margin-bottom: 3rem !important; }
+        .mb-8  { margin-bottom: 1.5rem !important; }
+        .gap-8 { gap: 1.5rem !important; }
+        .px-6  { padding-left: 1.25rem !important; padding-right: 1.25rem !important; }
+        .p-10  { padding: 2rem !important; }
+        .p-8   { padding: 1.5rem !important; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25%       { transform: translateY(-20px) rotate(2deg); }
+            50%       { transform: translateY(-10px) rotate(-2deg); }
+            75%       { transform: translateY(-30px) rotate(1deg); }
+        }
+
+        @keyframes floatReverse {
+            0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+            50%       { transform: translateY(30px) rotate(5deg) scale(1.1); }
+        }
+
+        @keyframes shimmer {
+            0%   { background-position: -1000px 0; }
+            100% { background-position:  1000px 0; }
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+            25%       { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+            50%       { border-radius: 50% 30% 60% 40% / 30% 70% 40% 60%; }
+            75%       { border-radius: 40% 70% 30% 60% / 70% 40% 60% 30%; }
+        }
+
+        @keyframes gradient-shift {
+            0%, 100% { background-position: 0%   50%; }
+            50%       { background-position: 100% 50%; }
+        }
+
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(50px); }
+            to   { opacity: 1; transform: translateY(0);    }
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow: 0 0 15px rgba(167, 139, 250, 0.4),
+                            0 0 30px rgba(167, 139, 250, 0.3),
+                            inset 0 0 10px rgba(167, 139, 250, 0.15);
+            }
+            50% {
+                box-shadow: 0 0 25px rgba(167, 139, 250, 0.7),
+                            0 0 50px rgba(167, 139, 250, 0.5),
+                            inset 0 0 15px rgba(167, 139, 250, 0.25);
+            }
+        }
+
+        .glass {
+            background: rgba(15, 10, 30, 0.35);
+            backdrop-filter: blur(25px) saturate(180%);
+            -webkit-backdrop-filter: blur(25px) saturate(180%);
+            border: 1px solid rgba(167, 139, 250, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(60, 20, 120, 0.3),
+                        inset 0 1px 0 0 rgba(255,255,255,0.08);
+        }
+
+        .glass-strong {
+            background: rgba(15, 10, 30, 0.6);
+            backdrop-filter: blur(35px) saturate(200%);
+            -webkit-backdrop-filter: blur(35px) saturate(200%);
+            border: 1px solid rgba(167, 139, 250, 0.3);
+            box-shadow: 0 12px 48px 0 rgba(60, 20, 120, 0.45),
+                        inset 0 2px 0 0 rgba(255,255,255,0.12);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #a78bfa 0%, #ec4899 50%, #f97316 100%);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradient-shift 5s ease infinite;
+        }
+
+        .text-glow {
+            text-shadow: 0 0 30px rgba(167, 139, 250, 0.6),
+                         0 0 60px rgba(167, 139, 250, 0.4),
+                         0 0 90px rgba(167, 139, 250, 0.2);
+        }
+
+        .animate-float         { animation: float 8s ease-in-out infinite; }
+        .animate-float-reverse { animation: floatReverse 10s ease-in-out infinite; }
+        .animate-pulse-glow    { animation: pulse-glow 3s ease-in-out infinite; }
+
+        .shimmer {
+            background: linear-gradient(90deg,
+                transparent 0%,
+                rgba(167, 139, 250, 0.4) 50%,
+                transparent 100%);
+            background-size: 1000px 100%;
+            animation: shimmer 3s infinite;
+        }
+
+        .morph-blob { animation: morph 10s ease-in-out infinite; }
+
+        .card-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .card-3d:hover {
+            transform: translateY(-15px) rotateX(5deg) rotateY(-5deg) scale(1.05);
+        }
+
+        #canvas-container {
+            position: fixed; top: 0; left: 0;
+            width: 100%; height: 100vh;
+            z-index: 0; pointer-events: none;
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fade-in-up 1s ease-out forwards;
+        }
+        .fade-in:nth-child(1) { animation-delay: 0.1s; }
+        .fade-in:nth-child(2) { animation-delay: 0.2s; }
+        .fade-in:nth-child(3) { animation-delay: 0.3s; }
+        .fade-in:nth-child(4) { animation-delay: 0.4s; }
+        .fade-in:nth-child(5) { animation-delay: 0.5s; }
+        .fade-in:nth-child(6) { animation-delay: 0.6s; }
+
+        .perspective-container { perspective: 1500px; }
+
+        .hero-gradient {
+            background:
+                radial-gradient(circle at 50% 50%, rgba(167, 139, 250, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(236,  72, 153, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 20% 80%, rgba(249, 115,  22, 0.12) 0%, transparent 50%);
+        }
+
+        .nav-blur {
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+        }
+
+        /* Noqta logo dot */
+        .noqta-logo-dot {
+            width: 14px; height: 14px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #a78bfa, #ec4899);
+            box-shadow: 0 0 12px rgba(167, 139, 250, 0.8);
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 4px;
+        }
